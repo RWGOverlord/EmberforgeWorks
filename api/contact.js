@@ -27,6 +27,8 @@ export default async function handler(req, res) {
     call: 'Free 30-minute call', blueprint: 'Blueprint (pricing section)', title: 'Title & escrow page', industries: 'Industries page',
     'title-dallas': 'Title & escrow — Dallas page', 'title-tampa': 'Title & escrow — Tampa page', 'title-nashville': 'Title & escrow — Nashville page',
     'dealers-dallas': 'Used auto dealers — Dallas page', 'pm-dallas': 'Property management — Dallas page',
+    'insurance-demo': 'Insurance demo — application tracker',
+    'dealers-demo': 'Used auto dealers demo — warranty repair board',
   };
   const intentKey = clean(body.intent);
   const intent  = Object.hasOwn(INTENTS, intentKey) ? INTENTS[intentKey] : '';
