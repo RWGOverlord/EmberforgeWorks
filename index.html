@@ -1230,6 +1230,17 @@
       title: 'Tell us what’s slowing you down.',
       sub: 'No cost, no obligation. Erick reads every inquiry and replies within a day to set a time.'
     },
+    /* the completion screen of each demo under /demos/ links here, e.g. /?intent=insurance-demo#contact */
+    'insurance-demo': {
+      kicker: 'Insurance application tracker',
+      title: 'Want this under your brand?',
+      sub: 'Tell us how your team tracks applications today. Erick replies within a day to set a free 30-minute call, and can show the full working version on it.'
+    },
+    'dealers-demo': {
+      kicker: 'Warranty repair board',
+      title: 'Want this for your dealership?',
+      sub: 'Tell us how a warranty repair moves through your store today. Erick replies within a day to set a free 30-minute call.'
+    },
     blueprint: {
       kicker: 'Start a Blueprint',
       title: 'Tell us what you’re trying to solve.',
@@ -1285,8 +1296,8 @@
     }
   }
 
-  /* blog pages link to /#contact; open the form when they land here */
-  if(location.hash === '#contact') openContact('call');
+  /* blog pages and the demos link to /#contact; open the form when they land here */
+  if(location.hash === '#contact') openContact(new URLSearchParams(location.search).get('intent') || 'call');
 </script>
 
 <script>
