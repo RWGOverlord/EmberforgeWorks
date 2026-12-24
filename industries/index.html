@@ -12,14 +12,14 @@
 
   gtag('config', 'G-Y73F9LR5TM');
 </script>
-<title>Who We Build For — Emberforge Works</title>
-<meta name="description" content="Custom workflow systems for title and escrow companies, insurance brokerages, property management firms, specialty trade contractors, and used auto dealerships. Built around the software you already run.">
+<title>Is This Your Business? — Emberforge Works</title>
+<meta name="description" content="Five signs your process has outgrown the tools around it, and two clickable examples of the custom workflow systems we build around the software you already run.">
 <link rel="canonical" href="https://www.emberforgeworks.com/industries/" />
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Emberforge Works">
 <meta property="og:url" content="https://www.emberforgeworks.com/industries/">
 <meta property="og:title" content="We build for businesses where the process is the product.">
-<meta property="og:description" content="Title and escrow, insurance brokerages, property management, specialty trades, and used auto dealerships: systems that sit around the software you already run.">
+<meta property="og:description" content="Five signs your process has outgrown the tools around it, with two clickable examples. Systems that sit around the software you already run.">
 <meta property="og:image" content="https://www.emberforgeworks.com/images/og-emberforge.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -121,6 +121,9 @@
   .ind-link{display:inline-block;margin-top:20px;color:var(--ember-2);border-bottom:1px solid rgba(255,122,24,.4);font-size:15px;transition:.2s}
   .ind-link:hover{color:var(--ember);border-color:var(--ember)}
   .ind-demo{display:block;width:fit-content;margin-top:18px}
+  .pains li b{color:var(--ink);font-weight:600}
+  .ex-acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .ex-acts .btn{padding:12px 22px}
   .ind-demo-note{color:var(--muted);font-size:13px;margin-top:8px}
   .ind-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;align-items:start}
   .pains{list-style:none;border-top:1px solid var(--line)}
@@ -215,13 +218,10 @@
         <button type="button" class="dd-btn active" aria-expanded="false" aria-controls="navWhoPanel" onclick="toggleWho(event)">Who we're for<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
         <div class="dd-panel" id="navWhoPanel">
           <div class="dd-col">
-            <p class="dd-h">By industry</p>
-            <a href="/title-escrow/">Title &amp; escrow</a>
-            <a href="/industries/#insurance-brokerages">Insurance brokerages</a>
-            <a href="/industries/#property-management">Property management</a>
-            <a href="/industries/#specialty-trades">Specialty trade contractors</a>
-            <a href="/industries/#auto-dealers">Used auto dealerships</a>
-            <a href="/industries/" class="dd-more">All industries &rarr;</a>
+            <p class="dd-h">Examples</p>
+            <a href="/demos/insurance-application-tracker/?from=site" data-demo="insurance">Insurance application tracker</a>
+            <a href="/demos/dealer-warranty-claims/?from=site" data-demo="dealers">Dealer warranty repair board</a>
+            <a href="/industries/" class="dd-more">Is this your business? &rarr;</a>
           </div>
           <div class="dd-col">
             <p class="dd-h">By workflow</p>
@@ -249,13 +249,10 @@
 <div class="mobile-menu" id="mobileMenu">
   <details class="m-who">
     <summary>Who we're for</summary>
-    <p class="dd-h">By industry</p>
-    <a href="/title-escrow/" onclick="closeMenu()">Title &amp; escrow</a>
-    <a href="/industries/#insurance-brokerages" onclick="closeMenu()">Insurance brokerages</a>
-    <a href="/industries/#property-management" onclick="closeMenu()">Property management</a>
-    <a href="/industries/#specialty-trades" onclick="closeMenu()">Specialty trade contractors</a>
-    <a href="/industries/#auto-dealers" onclick="closeMenu()">Used auto dealerships</a>
-    <a href="/industries/" onclick="closeMenu()">All industries &rarr;</a>
+    <p class="dd-h">Examples</p>
+    <a href="/demos/insurance-application-tracker/?from=site" data-demo="insurance" onclick="closeMenu()">Insurance application tracker</a>
+    <a href="/demos/dealer-warranty-claims/?from=site" data-demo="dealers" onclick="closeMenu()">Dealer warranty repair board</a>
+    <a href="/industries/" onclick="closeMenu()">Is this your business? &rarr;</a>
     <p class="dd-h">By workflow</p>
     <a href="/how-we-build/#client-intake" onclick="closeMenu()">Client intake &amp; status</a>
     <a href="/how-we-build/#job-tracking" onclick="closeMenu()">Job &amp; claims tracking</a>
@@ -273,35 +270,52 @@
 
 <header>
   <div class="wrap hero">
-    <span class="kicker">Who we're for</span>
+    <span class="kicker">Is this your business?</span>
     <h1>We build for businesses where <span class="ember">the process is the product.</span></h1>
-    <p class="lead">Every one of these industries runs on a handful of workflows that live in email, spreadsheets, and one veteran's memory. We map the workflow first, then build the system around it.</p>
+    <p class="lead">The industry matters less than the shape of the work. If your team spends its day passing a job between customers, outside parties and a spreadsheet, that is the work we build software for.</p>
     <p class="lead-2">Nothing below replaces the licensed or regulated software you already run. It sits around that software and handles everything that software doesn't.</p>
-    <div class="jump" role="navigation" aria-label="Industries on this page">
-      <a href="#title-escrow">Title &amp; escrow</a>
-      <a href="#insurance-brokerages">Insurance brokerages</a>
-      <a href="#property-management">Property management</a>
-      <a href="#specialty-trades">Specialty trade contractors</a>
-      <a href="#auto-dealers">Used auto dealerships</a>
+    <div class="jump" role="navigation" aria-label="On this page">
+      <a href="#fit">Signs it fits</a>
+      <a href="#insurance-brokerages">Example: an insurance brokerage</a>
+      <a href="#auto-dealers">Example: a used car dealership</a>
     </div>
   </div>
 </header>
 
-<section class="ind" id="title-escrow">
+<section class="ind" id="fit">
   <div class="wrap">
     <div class="ind-head reveal">
-      <span class="kicker">Title &amp; escrow</span>
-      <h2>Your escrow officer shouldn't be the status line.</h2>
-      <p class="ind-frame">A file board and status links that sit alongside SoftPro, Qualia, ResWare, or RamQuest, so agents and lenders can see where a file stands without calling, and outside-party requests come off the whiteboard.</p>
-      <a href="/title-escrow/" class="ind-link">See the full title &amp; escrow page &rarr;</a>
+      <span class="kicker">Signs it fits</span>
+      <h2>Five signs your process has outgrown the tools around it.</h2>
+      <p class="ind-frame">Most offices we talk to recognize three or more of these. Which industry they are in rarely changes the list.</p>
+    </div>
+    <div class="ind-grid reveal">
+      <ul class="pains">
+        <li><b>The work reaches outside your team.</b> Customers, vendors, shops, carriers or lenders each hold a piece of it, and none of them uses your software.</li>
+        <li><b>People call to ask where things stand.</b> Someone on your staff stops what they are doing to find out and call back.</li>
+        <li><b>A spreadsheet, a whiteboard or a notepad holds it together.</b> It is slow to update and easy to get wrong, and it gets harder to keep up as you grow.</li>
+        <li><b>One person knows how it really works.</b> When they are out, things slip, and nobody else can say why.</li>
+        <li><b>The software you pay for stops short.</b> It handles the accounting, the records or the regulated part well, and leaves the coordination around it to email and phone calls.</li>
+      </ul>
+      <div class="ind-answer">
+        <div class="ans">
+          <span class="ans-label">What we build</span>
+          <p>One system built around that process. Your customers follow their own job on a status page under your brand and get a text when you need something from them. The outside parties update their part from a link on their phone, with no login. Your team sees every open job, and who has to act next, on one screen that replaces the spreadsheet.</p>
+        </div>
+        <div class="ans">
+          <span class="ans-label stays">When it isn't a fit</span>
+          <p>If a product you can subscribe to already does the job, buy it, and we will say so on the first call. Custom software earns its cost when the process is particular to how your business runs, or when it sits in the gap between tools you already own.</p>
+        </div>
+        <a href="/how-we-build/" class="ind-link">See the workflows we build &rarr;</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="ind" id="insurance-brokerages">
+<section class="ind ex" id="insurance-brokerages">
   <div class="wrap">
     <div class="ind-head reveal">
-      <span class="kicker">Insurance brokerages</span>
+      <span class="kicker">Example 1 · An insurance brokerage</span>
       <h2>The application goes quiet during underwriting, and so does the client.</h2>
       <p class="ind-frame">Underwriting a whole life policy takes weeks, sometimes months, of exams, medical records, and carrier review. For a brokerage built on permanent coverage or infinite banking, that wait is where placements are lost:</p>
     </div>
@@ -327,91 +341,22 @@
           <p class="tier">Operations Platform <small>from $25,000 · typically 10–16 weeks</small></p>
           <p>Applicants follow their file through a secure link. Once a policy is in force, clients get their own secure login.</p>
         </div>
-        <button type="button" class="btn-ghost" onclick="openContact()">Talk through your version</button>
-        <a href="/demos/insurance-application-tracker/?from=site" class="ind-link ind-demo" data-demo="insurance">Try the application tracker demo &rarr;</a>
+        <div class="ex-acts">
+          <a href="/demos/insurance-application-tracker/?from=site" class="btn ex-demo" data-demo="insurance">Try the application tracker &rarr;</a>
+          <button type="button" class="btn-ghost" onclick="openContact()">Talk through your version</button>
+        </div>
         <p class="ind-demo-note">Clickable demo, about a minute. Fictional data, nothing to sign up for.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="ind" id="property-management">
+<section class="ind ex" id="auto-dealers">
   <div class="wrap">
     <div class="ind-head reveal">
-      <span class="kicker">Property management firms</span>
-      <h2>Every unit has a story, and it's spread across five inboxes.</h2>
-      <p class="ind-frame">Off-the-shelf property software handles rent and accounting well. It handles the rest badly:</p>
-      <a href="/property-management/dallas/" class="ind-link">Property managers in Dallas–Fort Worth: see your page &rarr;</a>
-    </div>
-    <div class="ind-grid reveal">
-      <ul class="pains">
-        <li>Maintenance requests come in by text, email, and phone. Assigning a vendor, confirming they showed up, getting photos back, and telling the tenant it's done is a chain of calls.</li>
-        <li>Owners want to know what's happening with their unit and email the manager to ask. The answer takes twenty minutes to assemble from three places.</li>
-        <li>Turnover is a checklist nobody wrote down: notice received, inspection, make-ready, listing, showings, application, lease. Units sit empty because a step got missed.</li>
-        <li>Vendors have no system, so every invoice, W-9, and insurance certificate is chased manually.</li>
-        <li>Inspections live in a phone's camera roll.</li>
-      </ul>
-      <div class="ind-answer">
-        <div class="ans">
-          <span class="ans-label">What we build</span>
-          <p>A work order and turnover system that sits beside your accounting software. Tenants submit requests through a link, vendors get assigned and update from their phone with photos, owners see status through a secure link instead of emailing you. Turnover runs as a tracked checklist with dates, so an empty unit is never a surprise. Vendor documents and expirations are tracked in one place.</p>
-        </div>
-        <div class="ans">
-          <span class="ans-label stays">What stays exactly as it is</span>
-          <p>Rent collection, accounting, and leases stay in your existing property management software. This connects to it where it makes sense and never duplicates it.</p>
-        </div>
-        <div class="lands">
-          <span class="ans-label">Where it usually lands</span>
-          <p class="tier">Workflow <small>from $15,000 · typically 6–10 weeks</small></p>
-          <p>Tenants, owners, and vendors respond through secure links; nobody needs an account.</p>
-        </div>
-        <button type="button" class="btn-ghost" onclick="openContact()">Talk through your version</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="ind" id="specialty-trades">
-  <div class="wrap">
-    <div class="ind-head reveal">
-      <span class="kicker">Specialty trade contractors</span>
-      <h2>The job runs fine. The paperwork around it doesn't.</h2>
-      <p class="ind-frame">Field service tools handle scheduling and invoicing for a plumber or an electrician. Specialty trades (fire protection, elevator, HVAC controls, commercial glazing, low-voltage) have a different problem:</p>
-    </div>
-    <div class="ind-grid reveal">
-      <ul class="pains">
-        <li>Work is recurring and compliance-driven. Inspections, certifications, and service intervals are tracked on a spreadsheet that someone updates when they remember.</li>
-        <li>Every job produces documents a customer or an inspector will eventually demand: test reports, certificates, photos, sign-offs. They live in email attachments and a technician's truck.</li>
-        <li>Bids and change orders go back and forth by email, and nobody can say which version the customer approved.</li>
-        <li>Customers call to ask when the next inspection is due or whether the report was filed.</li>
-        <li>Techs collect the same information on paper, then someone types it in.</li>
-      </ul>
-      <div class="ind-answer">
-        <div class="ans">
-          <span class="ans-label">What we build</span>
-          <p>A job and compliance record for every site you service. Recurring inspections and certifications schedule themselves and warn before they lapse. Technicians complete forms on a phone, with photos, and the report generates itself. Customers get a secure link to their site's history, next due dates, and every report you've ever filed for them. Change orders are approved with a click and stored against the job.</p>
-        </div>
-        <div class="ans">
-          <span class="ans-label stays">What stays exactly as it is</span>
-          <p>Dispatching and invoicing stay in your field service software if you have one. This is the layer for what that software forgets: the records, the deadlines, and the customer's questions.</p>
-        </div>
-        <div class="lands">
-          <span class="ans-label">Where it usually lands</span>
-          <p class="tier">Workflow <small>from $15,000 · typically 6–10 weeks</small></p>
-          <p>Field forms, generated documents, and customer links, with no customer logins to manage.</p>
-        </div>
-        <button type="button" class="btn-ghost" onclick="openContact()">Talk through your version</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="ind" id="auto-dealers">
-  <div class="wrap">
-    <div class="ind-head reveal">
-      <span class="kicker">Used auto dealerships · Warranty claims</span>
+      <span class="kicker">Example 2 · A used car dealership</span>
       <h2>Half a staffer's day is spent on phone tag between the customer and three service shops.</h2>
-      <p class="ind-frame">A dealership that sells warranties on used vehicles inherits a coordination job nobody planned for:</p>
+      <p class="ind-frame">A dealership that backs its own warranty and sends the repairs to outside shops inherits a coordination job nobody planned for:</p>
       <a href="/auto-dealers/dallas/" class="ind-link">Used car dealers in Dallas–Fort Worth: see your page &rarr;</a>
     </div>
     <div class="ind-grid reveal">
@@ -419,13 +364,12 @@
         <li>A customer calls with a problem. Staff confirm coverage, then call each service shop to find availability, hand the job off, and call back repeatedly to check status.</li>
         <li>The customer calls the dealership for updates because the shop won't call them.</li>
         <li>Which shop has which car, and where each claim stands, lives in one person's head and a notepad.</li>
-        <li>Warranty renewals suffer because the claim experience was slow and opaque, even when the repair was fine.</li>
-        <li>At roughly half of one staff member's day, the coordination alone costs a dealership around $25,000 a year in recoverable labor.</li>
+        <li>Nobody checks the shop's estimate before the work starts, and there is no record of who approved the cost.</li>
       </ul>
       <div class="ind-answer">
         <div class="ans">
           <span class="ans-label">What we build</span>
-          <p>Customers start their own claim online. They self-schedule against live shop availability from one master calendar. Each shop sees only its assigned jobs and updates status with photos and notes. Status changes email the customer automatically. Staff see every active claim on one dashboard and keep full control of which shop gets which job.</p>
+          <p>Customers start their own claim online. They self-schedule against live shop availability from one master calendar. Each shop sees only its assigned jobs and updates status with photos and notes. No repair starts until you approve the shop's estimate. Status changes reach the customer automatically. Staff see every active claim on one dashboard and keep full control of which shop gets which job.</p>
         </div>
         <div class="ans">
           <span class="ans-label stays">What stays exactly as it is</span>
@@ -436,8 +380,10 @@
           <p class="tier">Workflow <small>from $15,000 · typically 6–10 weeks</small></p>
           <p>Customers and shops work through secure links; the dealership is the only party that logs in.</p>
         </div>
-        <button type="button" class="btn-ghost" onclick="openContact()">Talk through your version</button>
-        <a href="/demos/dealer-warranty-claims/?from=site" class="ind-link ind-demo" data-demo="dealers">Try the warranty repair board demo &rarr;</a>
+        <div class="ex-acts">
+          <a href="/demos/dealer-warranty-claims/?from=site" class="btn ex-demo" data-demo="dealers">Try the warranty repair board &rarr;</a>
+          <button type="button" class="btn-ghost" onclick="openContact()">Talk through your version</button>
+        </div>
         <p class="ind-demo-note">Clickable demo, about a minute. Fictional data, nothing to sign up for.</p>
       </div>
     </div>
@@ -446,8 +392,8 @@
 
 <section class="cta-sec" id="contact">
   <div class="wrap">
-    <h2>Don't see your industry?</h2>
-    <p class="cta-copy">The pattern is the same everywhere: a process that reaches outside your team, a spreadsheet holding it together, and one person who knows how it really works. If that sounds like your office, a Blueprint will tell you exactly what fixing it takes and what it costs. $1,500, credited toward the build, and you own it either way.</p>
+    <h2>Not a brokerage or a dealership?</h2>
+    <p class="cta-copy">The same pattern turns up wherever a business sits between a customer and someone else's decision: a manufacturer, a carrier, a lender, a city office, a subcontractor. If that sounds like your office, a Blueprint will tell you exactly what fixing it takes and what it costs. $1,500, credited toward the build, and you own it either way.</p>
     <button type="button" class="btn" onclick="openContact()">Book a free 30-minute call</button>
     <div class="cta-sub">No cost, no obligation. Erick replies within a day to set a time.</div>
   </div>

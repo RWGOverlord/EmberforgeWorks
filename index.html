@@ -609,13 +609,10 @@
         <button type="button" class="dd-btn" aria-expanded="false" aria-controls="navWhoPanel" onclick="toggleWho(event)">Who we're for<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
         <div class="dd-panel" id="navWhoPanel">
           <div class="dd-col">
-            <p class="dd-h">By industry</p>
-            <a href="/title-escrow/">Title &amp; escrow</a>
-            <a href="/industries/#insurance-brokerages">Insurance brokerages</a>
-            <a href="/industries/#property-management">Property management</a>
-            <a href="/industries/#specialty-trades">Specialty trade contractors</a>
-            <a href="/industries/#auto-dealers">Used auto dealerships</a>
-            <a href="/industries/" class="dd-more">All industries &rarr;</a>
+            <p class="dd-h">Examples</p>
+            <a href="/demos/insurance-application-tracker/?from=site" data-demo="insurance">Insurance application tracker</a>
+            <a href="/demos/dealer-warranty-claims/?from=site" data-demo="dealers">Dealer warranty repair board</a>
+            <a href="/industries/" class="dd-more">Is this your business? &rarr;</a>
           </div>
           <div class="dd-col">
             <p class="dd-h">By workflow</p>
@@ -643,13 +640,10 @@
 <div class="mobile-menu" id="mobileMenu">
   <details class="m-who">
     <summary>Who we're for</summary>
-    <p class="dd-h">By industry</p>
-    <a href="/title-escrow/" onclick="closeMenu()">Title &amp; escrow</a>
-    <a href="/industries/#insurance-brokerages" onclick="closeMenu()">Insurance brokerages</a>
-    <a href="/industries/#property-management" onclick="closeMenu()">Property management</a>
-    <a href="/industries/#specialty-trades" onclick="closeMenu()">Specialty trade contractors</a>
-    <a href="/industries/#auto-dealers" onclick="closeMenu()">Used auto dealerships</a>
-    <a href="/industries/" onclick="closeMenu()">All industries &rarr;</a>
+    <p class="dd-h">Examples</p>
+    <a href="/demos/insurance-application-tracker/?from=site" data-demo="insurance" onclick="closeMenu()">Insurance application tracker</a>
+    <a href="/demos/dealer-warranty-claims/?from=site" data-demo="dealers" onclick="closeMenu()">Dealer warranty repair board</a>
+    <a href="/industries/" onclick="closeMenu()">Is this your business? &rarr;</a>
     <p class="dd-h">By workflow</p>
     <a href="/how-we-build/#client-intake" onclick="closeMenu()">Client intake &amp; status</a>
     <a href="/how-we-build/#job-tracking" onclick="closeMenu()">Job &amp; claims tracking</a>
@@ -801,49 +795,37 @@
     <div class="sec-head reveal">
       <h2>Built for businesses where the process is the product.</h2>
     </div>
-    <p class="lead-note reveal">Each of these runs on workflows that live in email, spreadsheets, and one veteran's memory. We build around the software you already run, not in place of it.</p>
+    <p class="lead-note reveal">The industry matters less than the shape of the work. These three signs turn up in nearly every office we build for. We build around the software you already run, not in place of it.</p>
     <div class="who reveal">
-      <div class="who-cols" aria-hidden="true"><span>Industry</span><span>Where the day goes</span><span>What we build</span></div>
-      <a class="who-row" href="/title-escrow/">
-        <span class="who-name">Title &amp; escrow</span>
-        <span class="who-pain">Agents and lenders call all day asking where a file stands, and your escrow officer stops to answer.</span>
-        <span class="who-build">A file board and status links that sit alongside SoftPro, Qualia, ResWare, or RamQuest.</span>
+      <div class="who-cols" aria-hidden="true"><span>The sign</span><span>Where the day goes</span><span>What we build</span></div>
+      <a class="who-row" href="/how-we-build/#client-intake">
+        <span class="who-name">Customers call to ask where things stand</span>
+        <span class="who-pain">Someone on your staff stops what they are doing to find out, then calls back.</span>
+        <span class="who-build">A status page under your brand, and a text with a secure link when you need something from them.</span>
         <span class="who-go" aria-hidden="true">&rarr;</span>
       </a>
-      <a class="who-row" href="/industries/#insurance-brokerages">
-        <span class="who-name">Insurance brokerages</span>
-        <span class="who-pain">Applicants go quiet during weeks of underwriting, and your team chases every exam and document by hand.</span>
-        <span class="who-build">A branded policy tracker, text prompts with secure links, and one pipeline dashboard in place of the spreadsheet.</span>
+      <a class="who-row" href="/how-we-build/#partner-access">
+        <span class="who-name">Outside parties hold part of the job</span>
+        <span class="who-pain">Shops, vendors, carriers or lenders each have a piece, and their updates arrive by phone and email.</span>
+        <span class="who-build">A link each outside party opens on a phone to update their part, with no login.</span>
         <span class="who-go" aria-hidden="true">&rarr;</span>
       </a>
-      <a class="who-row" href="/industries/#property-management">
-        <span class="who-name">Property management</span>
-        <span class="who-pain">Maintenance, owner questions, and turnover run on a chain of calls across five inboxes.</span>
-        <span class="who-build">Work orders, turnover checklists, and owner status links beside your accounting software.</span>
-        <span class="who-go" aria-hidden="true">&rarr;</span>
-      </a>
-      <a class="who-row" href="/industries/#specialty-trades">
-        <span class="who-name">Specialty trade contractors</span>
-        <span class="who-pain">Inspections, certifications, and test reports live in a spreadsheet and a technician's truck.</span>
-        <span class="who-build">A job and compliance record for every site, with inspections that schedule themselves.</span>
-        <span class="who-go" aria-hidden="true">&rarr;</span>
-      </a>
-      <a class="who-row" href="/industries/#auto-dealers">
-        <span class="who-name">Used auto dealerships</span>
-        <span class="who-pain">Warranty claims turn into phone tag between the customer and three service shops.</span>
-        <span class="who-build">Customers start claims and self-schedule, shops update status, and staff see every claim in one place.</span>
+      <a class="who-row" href="/how-we-build/#operations-dashboard">
+        <span class="who-name">A spreadsheet runs the process</span>
+        <span class="who-pain">The real pipeline lives in a spreadsheet, on a whiteboard, or in one person's memory.</span>
+        <span class="who-build">One screen showing every open job and who has to act next.</span>
         <span class="who-go" aria-hidden="true">&rarr;</span>
       </a>
     </div>
     <div class="who-demos reveal">
-      <span class="who-demos-h">Try one yourself</span>
+      <span class="who-demos-h">See it working</span>
       <a href="/demos/insurance-application-tracker/?from=site" data-demo="insurance">Insurance application tracker &rarr;</a>
       <a href="/demos/dealer-warranty-claims/?from=site" data-demo="dealers">Dealer warranty repair board &rarr;</a>
       <span class="who-demos-note">Clickable demos, about a minute each. Fictional data, nothing to sign up for.</span>
     </div>
     <div class="who-links reveal">
-      <a href="/industries/" class="more-link">See every industry in detail &rarr;</a>
-      <a href="/how-we-build/" class="more-link">Not on the list? See the workflows we build for any business &rarr;</a>
+      <a href="/industries/" class="more-link">Is this your business? Five signs and two examples &rarr;</a>
+      <a href="/how-we-build/" class="more-link">See the workflows we build &rarr;</a>
     </div>
   </div>
 </section>
