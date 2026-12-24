@@ -198,6 +198,11 @@
   .who-row:hover .who-name,.who-row:hover .who-go{color:var(--ember-2)}
   .who-row:hover .who-go{transform:translateX(3px)}
   .who-links{display:flex;flex-wrap:wrap;gap:0 32px}
+  .who-demos{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 28px;margin-top:30px;padding:20px 22px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+  .who-demos-h{font-family:"Bricolage Grotesque";font-weight:700;font-size:1.02rem;color:var(--ink)}
+  .who-demos a{color:var(--ember-2);text-decoration:none;border-bottom:1px solid var(--ember);padding-bottom:2px;font-size:15px;transition:.2s}
+  .who-demos a:hover{color:var(--ember)}
+  .who-demos-note{color:var(--muted);font-size:13.5px;flex-basis:100%}
 
   /* PILLARS */
   .pillar{border-left:2px solid var(--ember);padding:4px 0 4px 20px}
@@ -211,7 +216,7 @@
     font-family:"IBM Plex Sans",sans-serif;font-size:15px;
   }
   .founder-facts{
-    display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:18px 48px;
+    display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:18px 48px;
     padding:22px 0;margin-bottom:40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
   }
   .founder-facts dt{
@@ -830,6 +835,12 @@
         <span class="who-go" aria-hidden="true">&rarr;</span>
       </a>
     </div>
+    <div class="who-demos reveal">
+      <span class="who-demos-h">Try one yourself</span>
+      <a href="/demos/insurance-application-tracker/?from=site" data-demo="insurance">Insurance application tracker &rarr;</a>
+      <a href="/demos/dealer-warranty-claims/?from=site" data-demo="dealers">Dealer warranty repair board &rarr;</a>
+      <span class="who-demos-note">Clickable demos, about a minute each. Fictional data, nothing to sign up for.</span>
+    </div>
     <div class="who-links reveal">
       <a href="/industries/" class="more-link">See every industry in detail &rarr;</a>
       <a href="/how-we-build/" class="more-link">Not on the list? See the workflows we build for any business &rarr;</a>
@@ -1317,6 +1328,13 @@
 </script>
 
 <script>
+  /* analytics: clicks on links into the demos. ?from=site in the link tells these visits apart from outreach emails. */
+  document.addEventListener('click', e=>{
+    const a = e.target.closest && e.target.closest('a[data-demo]');
+    if(!a) return;
+    try{ if(typeof gtag==='function') gtag('event','demo_link_clicked',{ demo: a.dataset.demo, link_page: location.pathname, transport_type:'beacon' }); }catch(err){}
+  });
+
   /* "Who we're for" menu: click toggles (touch), hover opens (desktop), Escape or outside click closes */
   function toggleWho(e){
     e.stopPropagation();

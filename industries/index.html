@@ -120,6 +120,8 @@
   .ind-frame{color:var(--muted);font-size:1.05rem}
   .ind-link{display:inline-block;margin-top:20px;color:var(--ember-2);border-bottom:1px solid rgba(255,122,24,.4);font-size:15px;transition:.2s}
   .ind-link:hover{color:var(--ember);border-color:var(--ember)}
+  .ind-demo{display:block;width:fit-content;margin-top:18px}
+  .ind-demo-note{color:var(--muted);font-size:13px;margin-top:8px}
   .ind-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;align-items:start}
   .pains{list-style:none;border-top:1px solid var(--line)}
   .pains li{padding:16px 0 16px 22px;border-bottom:1px solid var(--line);color:var(--muted);font-size:.98rem;position:relative}
@@ -326,6 +328,8 @@
           <p>Applicants follow their file through a secure link. Once a policy is in force, clients get their own secure login.</p>
         </div>
         <button type="button" class="btn-ghost" onclick="openContact()">Talk through your version</button>
+        <a href="/demos/insurance-application-tracker/?from=site" class="ind-link ind-demo" data-demo="insurance">Try the application tracker demo &rarr;</a>
+        <p class="ind-demo-note">Clickable demo, about a minute. Fictional data, nothing to sign up for.</p>
       </div>
     </div>
   </div>
@@ -433,6 +437,8 @@
           <p>Customers and shops work through secure links; the dealership is the only party that logs in.</p>
         </div>
         <button type="button" class="btn-ghost" onclick="openContact()">Talk through your version</button>
+        <a href="/demos/dealer-warranty-claims/?from=site" class="ind-link ind-demo" data-demo="dealers">Try the warranty repair board demo &rarr;</a>
+        <p class="ind-demo-note">Clickable demo, about a minute. Fictional data, nothing to sign up for.</p>
       </div>
     </div>
   </div>
@@ -544,6 +550,13 @@
 </script>
 
 <script>
+  /* analytics: clicks on links into the demos. ?from=site in the link tells these visits apart from outreach emails. */
+  document.addEventListener('click', e=>{
+    const a = e.target.closest && e.target.closest('a[data-demo]');
+    if(!a) return;
+    try{ if(typeof gtag==='function') gtag('event','demo_link_clicked',{ demo: a.dataset.demo, link_page: location.pathname, transport_type:'beacon' }); }catch(err){}
+  });
+
   /* "Who we're for" menu: click toggles (touch), hover opens (desktop), Escape or outside click closes */
   function toggleWho(e){
     e.stopPropagation();
