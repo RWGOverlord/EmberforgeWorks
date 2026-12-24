@@ -449,7 +449,9 @@
 
   // contact modal (identical behavior to homepage)
   const cm = document.getElementById('contactModal');
-  function openContact(){ cm.classList.add('open'); document.body.style.overflow='hidden'; setTimeout(()=>document.getElementById('cName').focus(),120); }
+  /* analytics: which page and button a contact came from. Never send name, email, phone or message text. */
+  function trackContact(name, intent){ try{ if(typeof gtag==='function') gtag('event', name, { contact_intent: intent || 'call', contact_page: location.pathname }); }catch(e){} }
+  function openContact(){ cm.classList.add('open'); trackContact('contact_opened', 'call'); document.body.style.overflow='hidden'; setTimeout(()=>document.getElementById('cName').focus(),120); }
   function closeContact(){ cm.classList.remove('open'); document.body.style.overflow=''; }
   cm.addEventListener('click', e=>{ if(e.target===cm) closeContact(); });
   document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ if(cm.classList.contains('open')) closeContact(); closeMenu(); } });
@@ -469,9 +471,11 @@
     try{
       const res = await fetch('/api/contact', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload) });
       if(!res.ok) throw new Error('bad status');
+      trackContact('generate_lead', 'call');
       document.getElementById('formWrap').style.display='none';
       document.getElementById('formSuccess').style.display='block';
     }catch(err){
+      trackContact('contact_error', 'call');
       btn.disabled=false; btn.textContent='Request my free call';
       msg.className='form-msg err'; msg.innerHTML='Something went wrong sending that — please try again in a moment.';
     }

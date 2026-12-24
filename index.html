@@ -1249,6 +1249,8 @@
       sub: 'Every Blueprint starts with a free 30-minute call to confirm it’s a fit. Erick replies within a day to set a time.'
     }
   };
+  /* analytics: which page and button a contact came from. Never send name, email, phone or message text. */
+  function trackContact(name, intent){ try{ if(typeof gtag==='function') gtag('event', name, { contact_intent: intent || 'call', contact_page: location.pathname }); }catch(e){} }
   let contactIntent = 'call';
   function openContact(intent){
     contactIntent = CONTACT_COPY[intent] ? intent : 'call';
@@ -1256,7 +1258,7 @@
     document.getElementById('cmKicker').textContent = copy.kicker;
     document.getElementById('cmTitle').textContent = copy.title;
     document.getElementById('cmSub').textContent = copy.sub;
-    cm.classList.add('open'); document.body.style.overflow='hidden'; setTimeout(()=>document.getElementById('cName').focus(),120);
+    cm.classList.add('open'); trackContact('contact_opened', contactIntent); document.body.style.overflow='hidden'; setTimeout(()=>document.getElementById('cName').focus(),120);
   }
   function closeContact(){ cm.classList.remove('open'); document.body.style.overflow=''; }
   cm.addEventListener('click', e=>{ if(e.target===cm) closeContact(); });
@@ -1289,14 +1291,26 @@
         method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload)
       });
       if(!res.ok) throw new Error('bad status');
+      trackContact('generate_lead', contactIntent);
       document.getElementById('formWrap').style.display='none';
       document.getElementById('formSuccess').style.display='block';
     }catch(err){
+      trackContact('contact_error', contactIntent);
       btn.disabled=false; btn.textContent='Request my free call';
       msg.className='form-msg err';
       msg.innerHTML='Something went wrong sending that — please try again in a moment.';
     }
   }
+
+  /* analytics: fires once, when the top of the pricing section reaches the middle of the screen */
+  (function(){
+    const p = document.getElementById('packages');
+    if(!p || !('IntersectionObserver' in window)) return;
+    const po = new IntersectionObserver((es)=>{
+      if(es.some(e=>e.isIntersecting)){ po.disconnect(); try{ if(typeof gtag==='function') gtag('event','pricing_viewed'); }catch(e){} }
+    },{rootMargin:'0px 0px -50% 0px'});
+    po.observe(p);
+  })();
 
   /* blog pages and the demos link to /#contact; open the form when they land here */
   if(location.hash === '#contact') openContact(new URLSearchParams(location.search).get('intent') || 'call');
